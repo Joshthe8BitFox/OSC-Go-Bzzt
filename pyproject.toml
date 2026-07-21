@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osc-go-bzzt"
+version = "2.0.0"
+description = "Responsive VRChat OSC to PiShock desktop controller"
+requires-python = ">=3.11"
+dependencies = ["pyserial>=3.5", "zeroconf>=0.150"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+build = ["pyinstaller>=6.14"]
+
+[project.scripts]
+osc-go-bzzt = "pishock_studio.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["pcap*", "libpcap*", "pkg_about*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

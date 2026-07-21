@@ -1,0 +1,34 @@
+# Personal/local state
+config.json
+*.local.json
+*.log
+.env
+.env.*
+.auth-temp/
+
+# Controlled Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Build and release artifacts
+build/
+dist/
+release/
+*.spec
+/tools/
+
+# Unused legacy packet-capture dependencies (v2 uses OSCQuery)
+src/pcap/
+src/libpcap/
+src/pkg_about/
+src/serial/
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
